@@ -72,3 +72,7 @@ gnokey maketx addpkg \
 ## License
 
 MIT
+
+## Demo video
+
+https://github.com/ahoyyuhuy/secondshelf/releases/download/demo-v1/secondshelf-demo.mp4
